@@ -33,3 +33,44 @@ body{background:var(--paper);color:var(--ink);font-size:16px;line-height:1.7}
 @media(max-width:760px){.hero{padding-top:48px}.hero h1{font-size:clamp(44px,10vw,59px);line-height:1.06}.hero-desc{font-size:17px}.hero-eyebrow{font-size:11px}.hero-bottom>div>span{font-size:11px}.section,.section-light,.category-section{padding-block:64px}.section-intro h2,.solution-head h2,.section-top h2,.matching-copy h2,.trust-copy h2{font-size:clamp(35px,8vw,44px)}.section-intro>p,.section-top>p,.solution-head>p,.matching-copy>p,.trust-copy>p{font-size:16px}.page-hero{padding:62px 0 56px}.page-hero h1{font-size:clamp(42px,10vw,56px)}.page-hero p{font-size:17px}.final-cta{padding-block:66px}.final-inner h2{font-size:clamp(46px,10vw,58px)}.final-inner>p{font-size:17px}.platform-payments-copy h2{font-size:38px}.gap-card h3,.exchange-card h3,.benefit-card h3{font-size:22px}}
 @media(max-width:440px){.nav>a{font-size:15px}.hero h1{font-size:clamp(40px,10.5vw,48px)}.hero-desc{font-size:16px}.section-intro h2,.solution-head h2,.section-top h2,.matching-copy h2,.trust-copy h2{font-size:34px}.cap-card h3,.category-card h3{font-size:17px}.cap-card>p,.category-card p{font-size:14px}.platform-payments-copy h2{font-size:34px}.platform-payments-copy>p{font-size:15px}.payment-node>b{font-size:10px}.page-hero h1{font-size:42px}.page-hero p{font-size:16px}}
 .benefit-card .button.button-outline{background:#426d62;border-color:#426d62;color:#fff;box-shadow:none;font-size:14px;min-height:48px;padding:12px 18px}.benefit-card .button.button-outline:hover{background:#31564c;border-color:#31564c;color:#fff;transform:translateY(-2px)}.benefit-card .button.button-outline svg{color:currentColor}
+
+/* Type refinement: stronger hierarchy and readable supporting copy */
+body{font-size:17px;line-height:1.72;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Manrope,'DM Sans',sans-serif;font-weight:700;letter-spacing:-.045em}
+.nav>a,.sign-in{font-size:14px}
+.eyebrow{font-size:11px;letter-spacing:.13em}
+.button,.button-small,.button-outline{font-size:15px}
+.section-intro h2,.solution-head h2,.section-top h2,.matching-copy h2,.trust-copy h2{font-size:clamp(42px,4.5vw,58px);line-height:1.1;letter-spacing:-.05em}
+.section-intro>p,.section-top>p,.solution-head>p,.matching-copy>p,.trust-copy>p{font-size:18px;line-height:1.75}
+.cap-card h3,.category-card h3{font-size:19px;line-height:1.35}.cap-card>p,.category-card p{font-size:16px;line-height:1.6}
+.benefit-card h3{font-size:26px;line-height:1.24}.benefit-card li{font-size:16px;line-height:1.55}.benefit-card-head>span:last-child{font-size:12px}
+.generic-content{font-size:17px}.generic-content h2{font-size:clamp(32px,3.4vw,42px);line-height:1.2;letter-spacing:-.04em}.generic-content p{font-size:17px;line-height:1.78}.content-card h3{font-size:21px;line-height:1.35}.content-card p,.content-card li{font-size:16px;line-height:1.68}.step-item{padding:22px}.step-item>span{font-size:12px;letter-spacing:.12em}.step-item h3{font-size:20px;line-height:1.35}.step-item p{font-size:15px;line-height:1.7}
+.feature-detail h2{font-size:32px;line-height:1.25}.feature-detail h3{font-size:20px;line-height:1.45}.feature-detail p{font-size:17px;line-height:1.8}
+.notice{padding:16px 18px;font-size:14px;line-height:1.7}.contact-list span{font-size:15px;line-height:1.5}.form-field label{font-size:14px}.form-field input,.form-field textarea,.form-field select{font-size:16px;min-height:48px;padding:11px 13px}.form-field textarea{min-height:120px}
+.timeline article{padding:17px 15px}.timeline article span{font-size:11px}.timeline article b{font-size:15px}
+.footer-brand p,.footer-note p{font-size:15px;line-height:1.7}.footer-col>a{font-size:15px}.footer-bottom{font-size:13px}
+@media(max-width:760px){body{font-size:16px}.section-intro h2,.solution-head h2,.section-top h2,.matching-copy h2,.trust-copy h2{font-size:clamp(36px,8vw,46px)}.section-intro>p,.section-top>p,.solution-head>p,.matching-copy>p,.trust-copy>p{font-size:16px}.benefit-card h3{font-size:23px}.benefit-card li{font-size:15px}.generic-content h2{font-size:32px}.generic-content p{font-size:16px}.step-item h3{font-size:19px}.step-item p,.content-card p,.content-card li{font-size:15px}.feature-detail h2{font-size:28px}.feature-detail h3{font-size:18px}.feature-detail p{font-size:16px}.notice{font-size:13px}.footer-bottom{font-size:12px}}
+@media(max-width:440px){.eyebrow{font-size:10px}.section-intro h2,.solution-head h2,.section-top h2,.matching-copy h2,.trust-copy h2{font-size:35px}.benefit-card h3{font-size:21px}.generic-content h2{font-size:29px}.generic-content p{font-size:15px}.content-card h3{font-size:19px}.content-card p,.content-card li{font-size:14px}.step-item h3{font-size:18px}.step-item p{font-size:14px}.feature-detail h2{font-size:25px}.feature-detail h3{font-size:17px}.feature-detail p{font-size:15px}.form-field label{font-size:13px}}
+/* Darker supporting text on light surfaces for clearer reading */
+body{color:#20313a}
+.section-intro>p,.section-top>p,.solution-head>p,.matching-copy>p,.trust-copy>p,.generic-content p,.page-hero p{color:#34454e}
+.cap-card>p,.category-card p,.gap-card>p,.exchange-card>p,.benefit-card li,.footer-brand p,.footer-note p{color:#34454e}
+.step-item p,.content-card p,.content-card li,.feature-detail p,.contact-list span{color:#34454e}
+.notice{color:#354750}.dual-role-note{color:#3f5058}.footer-bottom{color:#4b5b63}.footer-bottom a{color:#273f4c}
+.eyebrow{color:#3e6275}.platform-payments-copy>p{color:#34454e}.platform-payments-foot{color:#40515a}
+/* Matching feature preview: keep every label readable and high-contrast */
+.matching-copy>p{color:#202f36;font-size:19px;line-height:1.75}
+.match-list{gap:16px 20px}.match-list span{color:#26363e;font-size:15px;line-height:1.5}
+.match-window-top{color:#334750;font-size:11px;letter-spacing:.1em}
+.match-requirement small{font-size:10px;color:#42545d}.match-requirement b{font-size:15px;color:#202f36}.match-requirement>div>span{font-size:12px;color:#40535d}.match-requirement>svg{color:#465963}
+.match-divider{font-size:11px;color:#3c4e57}.match-dimension>span:nth-child(2){font-size:13px;color:#263840}.match-dimension>b{font-size:11px;color:#263f4c}.dimension-symbol{color:#365d72}
+.match-caveat{font-size:12px;line-height:1.5;color:#34454e}.match-caveat svg{color:#b94d32}
+@media(max-width:760px){.matching-copy>p{font-size:17px}.match-list span{font-size:14px}.match-window-top{font-size:10px}.match-requirement b{font-size:14px}.match-requirement>div>span{font-size:11px}.match-dimension>span:nth-child(2){font-size:11px}.match-dimension>b{font-size:10px}.match-caveat{font-size:11px}}
+@media(max-width:440px){.matching-copy>p{font-size:16px}.match-list span{font-size:13px}.match-window-top{font-size:9px}.match-requirement b{font-size:13px}.match-requirement>div>span{font-size:10px}.match-dimension>span:nth-child(2){font-size:10px}.match-caveat{font-size:10px}}
+/* Explicit near-black text treatment requested for the matching section */
+.matching .eyebrow,.matching .matching-copy>p,.matching .match-list span,.matching .match-window-top,.matching .match-window .preview-tag,.matching .match-requirement small,.matching .match-requirement b,.matching .match-requirement>div>span,.matching .match-divider,.matching .match-dimension>span:nth-child(2),.matching .match-dimension>b,.matching .match-caveat{color:#101820!important}
+/* Make supporting copy visibly ink-dark, rather than subtly blue-gray */
+.section-intro>p,.section-top>p,.solution-head>p,.matching-copy>p,.trust-copy>p,.generic-content p,.page-hero p,.cap-card>p,.category-card p,.gap-card>p,.exchange-card>p,.benefit-card li,.content-card p,.content-card li,.step-item p,.feature-detail p,.contact-list span{color:#111820!important;font-weight:500}
+.matching .match-list span,.matching .match-dimension>span:nth-child(2),.matching .match-dimension>b,.matching .match-requirement>div>span,.matching .match-caveat{color:#111820!important;font-weight:500}
+.center-exchange h3{color:#fffdf8}.center-exchange .exchange-index{color:#c5d5d9}.center-exchange p{color:#edf2ef!important}.center-exchange>a{color:#ffc08e!important}.center-exchange>a:hover{color:#fffdf8!important}
+.footer-col>b,.footer-note .eyebrow{color:#172b33!important}.footer-col>a{color:#253740!important;font-weight:500}.footer-col>a:hover{color:#a9432d!important}.footer-brand p,.footer-note p{color:#263840!important}.footer-bottom{color:#34454e!important}.footer-bottom a{color:#172b33!important}.footer-bottom a:hover{color:#a9432d!important}.brand-light{color:#435660}
